@@ -1,0 +1,5 @@
+MODEL_NAME = "gpt-image-1"
+
+DEFAULT_SIZE = "1024x1024"
+
+MAX_IMAGES = 3
